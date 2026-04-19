@@ -1,2 +1,6 @@
 *.o
 accountsystem
+
+# Java / Maven
+target/
+*.class
